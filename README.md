@@ -62,6 +62,14 @@ https://github.com/somayakhan171-debug/dreamy-book
 
 GitHub: https://github.com/somayakhan171-debug
 
+📊 GitHub Stats
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=somayakhan171-debug&show_icons=true&theme=tokyonight)
+
 ## 👀 Profile Visitors
 
 ![Profile Views](https://komarev.com/ghpvc/?username=somayakhan171-debug&color=blueviolet&style=flat-square)
+
+""Typing SVG" (https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B57EDC&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hnin+Thazin+Oo;Aspiring+Web+Developer;Learning+and+Building+Every+Day)" (https://git.io/typing-svg)
+
+
