@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hi there, I'm Hnin Thazin Oo! 👋
 
-<!--
-**somayakhan171-debug/somayakhan171-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Web Developer | Learning, Building & Growing 🚀
 
-Here are some ideas to get you started:
+## 💜 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👋 Hi, I'm Hnin Thazin Oo.
+
+💻 I'm a beginner Web Developer who enjoys creating websites.
+
+🌱 Currently learning HTML, CSS, JavaScript and React.
+
+🚀 I enjoy building small projects and improving my coding skills.
+
+🎯 Working towards becoming a professional Web Developer.
+
+✨ Always curious to learn something new and explore technology.
+
+
+# 🛠️ Skills & Technologies
+
+* Frontend Development
+
+HTML
+
+CSS
+
+Bootstrap
+
+JavaScript
+
+jQuery
+
+* Design
+
+Figma
+
+* Tools & Others
+
+GitHub
+
+API
+
+## My Projects
+
+1. My Finance – Personal Finance Tracker
+Personal income and expense tracking website.
+Built with HTML, CSS and JavaScript.
+Features: Add, edit, delete and filter transactions.
+
+https://github.com/somayakhan171-debug/myfinancetracker
+
+
+2. Dreamy Book Website – 
+A dreamy and elegant book website.
+Built with React, Bootstrap and Open Library API.
+Features: Book search, book details and favorite books.
+
+https://github.com/somayakhan171-debug/dreamy-book
+
+# 📫 Contact Me
+
+GitHub: https://github.com/somayakhan171-debug
