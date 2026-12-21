@@ -62,6 +62,6 @@ https://github.com/somayakhan171-debug/dreamy-book
 
 GitHub: https://github.com/somayakhan171-debug
 
-📊 GitHub Stats
+## 👀 Profile Visitors
 
-￼
+![Profile Views](https://komarev.com/ghpvc/?username=somayakhan171-debug&color=blueviolet&style=flat-square)
