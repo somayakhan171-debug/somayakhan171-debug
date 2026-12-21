@@ -73,3 +73,6 @@ GitHub: https://github.com/somayakhan171-debug
 ""Typing SVG" (https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B57EDC&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hnin+Thazin+Oo;Aspiring+Web+Developer;Learning+and+Building+Every+Day)" (https://git.io/typing-svg)
 
 
+---
+
+✨ Thanks for visiting my profile! Have a great day! 💜
